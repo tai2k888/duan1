@@ -1,15 +1,35 @@
 <!DOCTYPE html>
 <html lang="vi">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Đăng nhập / Đăng ký</title>
+    <link rel="stylesheet" href="./css/style.css" />
   </head>
   <body>
-    <h1>Trang chủ</h1>
-    <h2>
-      <a href="./login.html">tạo tài khoản</a>|
-      <a href="./accset/noaccount.html">sử dụng không cần tài khoản</a>
-    </h2>
+    <div class="card">
+      <h2 id="formTitle">Đăng nhập</h2>
+
+      <form id="authForm">
+        <input type="text" id="username" placeholder="Tên đăng nhập" required />
+        <input type="password" id="password" placeholder="Mật khẩu" required />
+        <input
+          type="password"
+          id="passwordConfirm"
+          placeholder="Xác nhận mật khẩu"
+          style="display: none"
+        />
+        <button type="submit" id="submitBtn">Đăng nhập</button>
+      </form>
+
+      <p id="message"></p>
+
+      <p class="switch">
+        <span id="switchText">Chưa có tài khoản?</span>
+        <button id="toggleBtn">Tạo tài khoản</button>
+      </p>
+    </div>
+
+    <script src="./script/script.js"></script>
   </body>
 </html>
